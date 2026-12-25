@@ -1,0 +1,41 @@
+name: jadwalku
+description: JadwalKu - Aplikasi Informasi Jadwal Kuliah Mahasiswa
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.3.3
+  google_fonts: ^6.2.1
+  path: ^1.9.0
+  crypto: ^3.0.3
+  shared_preferences: ^2.2.3
+  pdf: ^3.10.8
+  printing: ^5.12.0
+  qr_flutter: ^4.1.0
+  mobile_scanner: ^5.2.3
+  device_info_plus: ^10.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.14.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+
+# Ikon iOS dibuat otomatis (Android & web sudah disertakan).
+# Di Mac setelah folder ios/ ada: dart run flutter_launcher_icons
+flutter_launcher_icons:
+  image_path: "assets/icon/icon.png"
+  ios: true
+  android: false
+  web:
+    generate: false
+  remove_alpha_ios: true
